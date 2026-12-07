@@ -4,9 +4,16 @@
 <link href="https://mobiledesignrounds.com/feed.xml" rel="self"/>
 <link href="https://mobiledesignrounds.com/"/>
 <id>https://mobiledesignrounds.com/</id>
-<updated>2026-11-30T00:00:00Z</updated>
+<updated>2026-12-07T00:00:00Z</updated>
 <author><name>Manuel Lorenzo</name></author>
 <subtitle>Mobile system design case studies for Android and iOS engineers</subtitle>
+<entry>
+<title>Follow-up round: the app is rarely opened and the queue is waiting</title>
+<link href="https://mobiledesignrounds.com/follow-up/rarely-opened-queue/"/>
+<id>https://mobiledesignrounds.com/follow-up/rarely-opened-queue/</id>
+<updated>2026-12-07T00:00:00Z</updated>
+<summary>The user does not open the app for three weeks and the analytics queue is full. When do the events reach the server?</summary>
+</entry>
 <entry>
 <title>Follow-up round: the user logs out offline on a shared phone</title>
 <link href="https://mobiledesignrounds.com/follow-up/logout-offline-shared-phone/"/>
