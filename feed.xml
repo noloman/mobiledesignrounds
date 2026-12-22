@@ -4,9 +4,16 @@
 <link href="https://mobiledesignrounds.com/feed.xml" rel="self"/>
 <link href="https://mobiledesignrounds.com/"/>
 <id>https://mobiledesignrounds.com/</id>
-<updated>2026-12-15T00:00:00Z</updated>
+<updated>2026-12-22T00:00:00Z</updated>
 <author><name>Manuel Lorenzo</name></author>
 <subtitle>Mobile system design case studies for Android and iOS engineers</subtitle>
+<entry>
+<title>Follow-up round: a late image arrives after the row was reused</title>
+<link href="https://mobiledesignrounds.com/follow-up/late-image-reused-row/"/>
+<id>https://mobiledesignrounds.com/follow-up/late-image-reused-row/</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<summary>Row 3 asked for an image, the user scrolled, and the view now shows row 40. What happens when the answer for row 3 arrives?</summary>
+</entry>
 <entry>
 <title>Follow-up round: the app is killed in the middle of a run</title>
 <link href="https://mobiledesignrounds.com/follow-up/run-killed-midway/"/>
