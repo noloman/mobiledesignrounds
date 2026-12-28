@@ -4,9 +4,16 @@
 <link href="https://mobiledesignrounds.com/feed.xml" rel="self"/>
 <link href="https://mobiledesignrounds.com/"/>
 <id>https://mobiledesignrounds.com/</id>
-<updated>2026-12-22T00:00:00Z</updated>
+<updated>2026-12-29T00:00:00Z</updated>
 <author><name>Manuel Lorenzo</name></author>
 <subtitle>Mobile system design case studies for Android and iOS engineers</subtitle>
+<entry>
+<title>Follow-up round: the phone clock is wrong and the hold is counting down</title>
+<link href="https://mobiledesignrounds.com/follow-up/hold-countdown-wrong-clock/"/>
+<id>https://mobiledesignrounds.com/follow-up/hold-countdown-wrong-clock/</id>
+<updated>2026-12-29T00:00:00Z</updated>
+<summary>The booking app holds seats while the user pays, and the phone clock is 20 minutes fast. How does the screen know when the hold ends?</summary>
+</entry>
 <entry>
 <title>Follow-up round: a late image arrives after the row was reused</title>
 <link href="https://mobiledesignrounds.com/follow-up/late-image-reused-row/"/>
